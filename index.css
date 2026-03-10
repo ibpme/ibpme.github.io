@@ -176,6 +176,7 @@ main {
   display: flex;
   justify-content: flex-start;
   flex-direction: column;
+  padding-bottom: 2rem;
 }
 
 .projects h1 {
@@ -186,38 +187,58 @@ main {
   font-size: 2rem;
 }
 
-th,
-tr,
-ul {
-  color: #fff;
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+  gap: 1.5rem;
+  padding: 0 2rem 1rem;
+  text-align: left;
 }
 
-th {
-  font-size: 1.5rem;
-}
-tr {
-  font-weight: 400;
-}
-
-.projects-table {
-  margin: auto;
-  margin-top: 2rem;
-  margin-bottom: 2rem;
-  width: 80%;
-  border-spacing: 0px;
+.project-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
-.projects-table th,
-td {
-  border-collapse: collapse;
-  padding: 1rem;
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  border-color: rgba(255, 255, 255, 0.3);
 }
-.projects-table th {
-  border-top: 1px solid #fff;
-  border-bottom: 1px solid #fff;
+
+.project-card h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
 }
-.projects-table tr > td {
-  border-bottom: 0.5px solid #fff;
+
+.project-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.5;
+  flex: 1;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tech-tag {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 2rem;
+  padding: 0.2rem 0.75rem;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.85);
 }
 
 @media (max-width: 1280px) {
@@ -243,8 +264,8 @@ td {
     max-width: 25rem;
     max-height: 35rem;
   }
-  .frameworks {
-    display: none;
+  .projects-grid {
+    grid-template-columns: 1fr;
   }
 }
 
