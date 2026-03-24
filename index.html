@@ -1,114 +1,532 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+
+<html class="light" lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="index.css" />
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <title>ibpme.github.io</title>
-    <meta name="description" content="Iman-Budi Pranakasih developer website deployed on github, ibpme.github.io">
-    <meta name="keywords" content="HTML, CSS, JavaScript, ibpme , Iman-Budi Pranakasih , github, github-pages">
-    <meta name="author" content="Iman-Budi Prankasih">
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;700;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <title>ibpme – Full-Stack Developer & Creator</title>
+    <meta
+      name="description"
+      content="Iman-Budi Pranakasih – Full-stack developer focusing on elegant, scalable solutions at the intersection of frontend and backend systems."
+    />
+    <meta
+      name="keywords"
+      content="developer, portfolio, full-stack, Python, JavaScript, ReactJS, web development"
+    />
+    <meta name="author" content="Iman-Budi Pranakasih" />
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        scroll-behavior: smooth;
+      }
+      /* Custom scrollbar for minimalist look */
+      ::-webkit-scrollbar {
+        width: 4px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f9f9f9;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #000;
+      }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface": "#1a1c1c",
+              "on-secondary": "#ffffff",
+              "on-secondary-container": "#1c1b1b",
+              "surface-variant": "#e2e2e2",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed-variant": "#e2e2e2",
+              surface: "#f9f9f9",
+              background: "#f9f9f9",
+              "surface-bright": "#f9f9f9",
+              "error-container": "#ffdad6",
+              "surface-container-high": "#e8e8e8",
+              "secondary-fixed-dim": "#adabaa",
+              "surface-tint": "#5e5e5e",
+              "tertiary-fixed-dim": "#464747",
+              "on-background": "#1a1c1c",
+              "on-primary": "#e2e2e2",
+              "on-primary-container": "#ffffff",
+              "on-primary-fixed": "#ffffff",
+              "on-error-container": "#410002",
+              "secondary-container": "#d6d4d3",
+              "surface-container": "#eeeeee",
+              "on-tertiary-fixed": "#ffffff",
+              "surface-container-highest": "#e2e2e2",
+              error: "#ba1a1a",
+              "inverse-primary": "#c6c6c6",
+              "on-secondary-fixed-variant": "#3c3b3b",
+              "on-tertiary": "#e3e2e2",
+              "on-error": "#ffffff",
+              "secondary-fixed": "#c8c6c5",
+              "primary-fixed-dim": "#474747",
+              "tertiary-fixed": "#5e5e5e",
+              "outline-variant": "#c6c6c6",
+              outline: "#777777",
+              "primary-container": "#3b3b3b",
+              "on-secondary-fixed": "#1c1b1b",
+              "tertiary-container": "#747474",
+              "primary-fixed": "#5e5e5e",
+              "on-surface-variant": "#474747",
+              primary: "#000000",
+              "on-tertiary-fixed-variant": "#e3e2e2",
+              "inverse-on-surface": "#f0f1f1",
+              "on-tertiary-container": "#ffffff",
+              tertiary: "#3b3b3c",
+              "surface-container-low": "#f3f3f4",
+              secondary: "#5f5e5e",
+              "surface-dim": "#dadada",
+              "inverse-surface": "#2f3131",
+            },
+            fontFamily: {
+              headline: ["Inter"],
+              body: ["Inter"],
+              label: ["Inter"],
+            },
+            borderRadius: {
+              DEFAULT: "0rem",
+              lg: "0rem",
+              xl: "0rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
   </head>
-
-  <body class="background">
-    <header>
-      <div class="transparent">
-        <div class="text-container">
-          <h1>ibpme.github.io</h1>
-        </div>
+  <body
+    class="bg-surface text-primary selection:bg-primary selection:text-white"
+  >
+    <!-- TopNavBar -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-[#f9f9f9]/80 backdrop-blur-md flex justify-between items-center px-8 py-6 w-full max-w-none"
+    >
+      <div class="text-xl font-bold tracking-tighter text-black">IBPME</div>
+      <div
+        class="hidden md:flex gap-12 font-['Inter'] font-normal tracking-tight text-sm"
+      >
+        <a
+          class="text-[#474747] hover:text-black transition-colors duration-300"
+          href="#projects"
+          >PROJECTS</a
+        >
+        <a
+          class="text-[#474747] hover:text-black transition-colors duration-300"
+          href="#gallery"
+          >GALLERY</a
+        >
+        <a
+          class="text-[#474747] hover:text-black transition-colors duration-300"
+          href="#about"
+          >ABOUT</a
+        >
+        <a
+          class="text-[#474747] hover:text-black transition-colors duration-300"
+          href="#contact"
+          >CONTACT</a
+        >
       </div>
-    </header>
-
-    <div class="transparent">
-      <main>
-        <div class="photo-title">
-          <h1>photos.</h1>
-        </div>
-        <section class="album">
-          <div data-aos="fade-right" data-aos-duration="1500" class="caption">
-            <h1>braga.</h1>
-          </div>
-          <div class="photos">
-            <div
-              data-aos="fade-right"
-              data-aos-duration="3000"
-              class="image-container"
+      <div class="md:hidden">
+        <span class="material-symbols-outlined cursor-pointer">menu</span>
+      </div>
+    </nav>
+    <main class="pt-32">
+      <!-- Hero Section -->
+      <section class="px-8 mb-48">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
+          <div class="md:col-span-8">
+            <h1
+              class="text-[clamp(3.5rem,15vw,10rem)] leading-[0.85] font-black tracking-tighter uppercase mb-12"
             >
-              <img class="photo photo1" src="./img/photo1.jpg" />
-            </div>
-            <div
-              data-aos="fade-left"
-              data-aos-duration="3000"
-              class="image-container"
+              imanbudip
+            </h1>
+            <p
+              class="max-w-xl text-xl md:text-2xl font-light leading-relaxed text-on-surface-variant"
             >
-              <img class="photo photo2" src="./img/photo2.jpg" />
-            </div>
+              Full-stack developer crafting elegant solutions at the
+              intersection of systems design and user experience.
+            </p>
           </div>
-          <div data-aos="fade-right" data-aos-duration="1500" class="caption">
-            <h1>himatika.</h1>
-          </div>
-          <div class="photos">
+          <div
+            class="md:col-span-4 aspect-[3/4] overflow-hidden bg-surface-dim"
+          >
             <div
-              data-aos="fade-right"
-              data-aos-duration="3000"
-              class="image-container"
+              class="w-full h-full bg-gradient-to-br from-primary-container to-primary flex items-center justify-center text-on-primary text-9xl font-black"
             >
-              <img class="photo photo3" src="./img/photo3.jpg" />
-            </div>
-            <div
-              data-aos="fade-left"
-              data-aos-duration="3000"
-              class="image-container"
-            >
-              <img class="photo photo4" src="./img/photo4.jpg " />
-            </div>
-          </div>
-        </section>
-      </main>
-    </div>
-    <div class="transparent">
-      <section class="projects">
-        <h2>Projects</h2>
-        <div class="projects-grid">
-          <div class="project-card">
-            <h3><a href="https://idx-dashboard.imanbudip.me" target="_blank" rel="noopener noreferrer">IDX Dashboard</a></h3>
-            <p>Tool to explore shareholders holding &gt;1% in all IDX-listed companies.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">JavaScript</span>
-            </div>
-          </div>
-          <div class="project-card">
-            <h3><a href="./pokercash-client">PokerCash</a></h3>
-            <p>Tool for simulating poker chips.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">ReactJS</span>
-              <span class="tech-tag">Python</span>
-            </div>
-          </div>
-          <div class="project-card">
-            <h3><a href="./COVID-API">COVID-19 API</a></h3>
-            <p>A simple prototype for COVID-19 data fetching.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">Charts.js</span>
-            </div>
-          </div>
-          <div class="project-card">
-            <h3><a href="./NeuralNetworkFromScratch">MNIST Neural Network</a></h3>
-            <p>A web interface for a MNIST Neural Network model built without frameworks.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">JavaScript</span>
+              ME
             </div>
           </div>
         </div>
       </section>
-    </div>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-      AOS.init();
-    </script>
+      <!-- Featured Projects Section -->
+      <section class="px-8 mb-48" id="projects">
+        <div
+          class="flex flex-col md:flex-row justify-between items-baseline mb-16 gap-4"
+        >
+          <h2 class="text-xs tracking-[0.2em] font-bold uppercase text-outline">
+            Selected Works / 024
+          </h2>
+          <span
+            class="h-[1px] flex-grow bg-outline-variant/20 mx-8 hidden md:block"
+          ></span>
+          <p class="text-xs tracking-widest uppercase">Project index</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24">
+          <!-- Project 1 -->
+          <div class="group cursor-pointer">
+            <div class="aspect-video mb-6 overflow-hidden bg-surface-container">
+              <div
+                class="w-full h-full bg-gradient-to-br from-surface-container-high to-surface-container flex items-center justify-center text-on-surface-variant font-bold text-2xl"
+              >
+                IDX Dashboard
+              </div>
+            </div>
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-lg font-bold tracking-tight mb-1">
+                  <a
+                    href="https://idx-dashboard.imanbudip.me"
+                    target="_blank"
+                    class="hover:opacity-70 transition-opacity"
+                    >IDX DASHBOARD</a
+                  >
+                </h3>
+                <p
+                  class="text-xs tracking-widest uppercase text-on-surface-variant"
+                >
+                  Data Platform / 2024
+                </p>
+              </div>
+              <span class="material-symbols-outlined text-sm">north_east</span>
+            </div>
+          </div>
+          <!-- Project 2 -->
+          <div class="group cursor-pointer md:mt-24">
+            <div class="aspect-video mb-6 overflow-hidden bg-surface-container">
+              <div
+                class="w-full h-full bg-gradient-to-br from-surface-container-high to-surface-container flex items-center justify-center text-on-surface-variant font-bold text-2xl"
+              >
+                PokerCash
+              </div>
+            </div>
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-lg font-bold tracking-tight mb-1">
+                  <a
+                    href="./pokercash-client"
+                    class="hover:opacity-70 transition-opacity"
+                    >POKERCASH</a
+                  >
+                </h3>
+                <p
+                  class="text-xs tracking-widest uppercase text-on-surface-variant"
+                >
+                  Interactive Tool / 2023
+                </p>
+              </div>
+              <span class="material-symbols-outlined text-sm">north_east</span>
+            </div>
+          </div>
+          <!-- Project 3 -->
+          <div class="group cursor-pointer">
+            <div class="aspect-video mb-6 overflow-hidden bg-surface-container">
+              <div
+                class="w-full h-full bg-gradient-to-br from-surface-container-high to-surface-container flex items-center justify-center text-on-surface-variant font-bold text-2xl"
+              >
+                Neural Network
+              </div>
+            </div>
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-lg font-bold tracking-tight mb-1">
+                  <a
+                    href="./NeuralNetworkFromScratch"
+                    class="hover:opacity-70 transition-opacity"
+                    >MNIST NETWORK</a
+                  >
+                </h3>
+                <p
+                  class="text-xs tracking-widest uppercase text-on-surface-variant"
+                >
+                  ML / 2023
+                </p>
+              </div>
+              <span class="material-symbols-outlined text-sm">north_east</span>
+            </div>
+          </div>
+          <!-- Project 4 -->
+          <div class="group cursor-pointer md:mt-24">
+            <div class="aspect-video mb-6 overflow-hidden bg-surface-container">
+              <div
+                class="w-full h-full bg-gradient-to-br from-surface-container-high to-surface-container flex items-center justify-center text-on-surface-variant font-bold text-2xl"
+              >
+                COVID-19 API
+              </div>
+            </div>
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-lg font-bold tracking-tight mb-1">
+                  <a
+                    href="./COVID-API"
+                    class="hover:opacity-70 transition-opacity"
+                    >COVID-19 API</a
+                  >
+                </h3>
+                <p
+                  class="text-xs tracking-widest uppercase text-on-surface-variant"
+                >
+                  Data Visualization / 2021
+                </p>
+              </div>
+              <span class="material-symbols-outlined text-sm">north_east</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Photography Gallery Section -->
+      <section class="bg-surface-container-low py-32 px-8 mb-48" id="gallery">
+        <div class="mb-24">
+          <h2 class="text-7xl font-black tracking-tighter uppercase mb-4">
+            MOMENTS
+          </h2>
+          <p class="text-xs tracking-[0.3em] uppercase text-outline">
+            A collection of captured perspectives
+          </p>
+        </div>
+        <div class="columns-1 md:columns-3 gap-8 space-y-8">
+          <div class="overflow-hidden bg-surface-dim">
+            <img
+              alt="Photo 1"
+              class="w-full h-auto grayscale filter contrast-125"
+              src="./img/photo1.jpg"
+            />
+          </div>
+          <div class="overflow-hidden bg-surface-dim">
+            <img
+              alt="Photo 2"
+              class="w-full h-auto grayscale"
+              src="./img/photo2.jpg"
+            />
+          </div>
+          <div class="overflow-hidden bg-surface-dim">
+            <img
+              alt="Photo 3"
+              class="w-full h-auto grayscale filter brightness-90"
+              src="./img/photo3.jpg"
+            />
+          </div>
+          <div class="overflow-hidden bg-surface-dim">
+            <img
+              alt="Photo 4"
+              class="w-full h-auto grayscale"
+              src="./img/photo4.jpg"
+            />
+          </div>
+          <div class="overflow-hidden bg-surface-dim">
+            <img
+              alt="Profile"
+              class="w-full h-auto grayscale filter contrast-110"
+              src="./img/profile.jpg"
+            />
+          </div>
+          <div class="overflow-hidden bg-surface-dim">
+            <img
+              alt="Profile Alt"
+              class="w-full h-auto grayscale"
+              src="./img/profile3.jpg"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- Archive Section -->
+      <section class="bg-surface py-32 px-8 mb-48" id="archive">
+        <div class="mb-24">
+          <h2 class="text-7xl font-black tracking-tighter uppercase mb-4">
+            TECHNICAL TOOLKIT
+          </h2>
+          <p class="text-xs tracking-[0.3em] uppercase text-outline">
+            Core technologies & frameworks
+          </p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div class="bg-surface-container-lowest p-8">
+            <p
+              class="text-[10px] tracking-widest uppercase opacity-50 mb-4 font-bold"
+            >
+              Backend
+            </p>
+            <div class="space-y-2 text-sm">
+              <p>Python</p>
+              <p>JavaScript</p>
+              <p>Node.js</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest p-8">
+            <p
+              class="text-[10px] tracking-widest uppercase opacity-50 mb-4 font-bold"
+            >
+              Frontend
+            </p>
+            <div class="space-y-2 text-sm">
+              <p>ReactJS</p>
+              <p>JavaScript</p>
+              <p>Tailwind CSS</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest p-8">
+            <p
+              class="text-[10px] tracking-widest uppercase opacity-50 mb-4 font-bold"
+            >
+              Tools
+            </p>
+            <div class="space-y-2 text-sm">
+              <p>Git</p>
+              <p>Docker</p>
+              <p>GitHub</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest p-8">
+            <p
+              class="text-[10px] tracking-widest uppercase opacity-50 mb-4 font-bold"
+            >
+              Data
+            </p>
+            <div class="space-y-2 text-sm">
+              <p>Charts.js</p>
+              <p>Data Analysis</p>
+              <p>ML/AI</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- About Section -->
+      <section class="px-8 mb-48" id="about">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+          <div class="md:col-span-4">
+            <h2 class="text-xs tracking-[0.2em] font-bold uppercase mb-8">
+              Philosophy / Approach
+            </h2>
+          </div>
+          <div class="md:col-span-8">
+            <div class="space-y-12">
+              <p
+                class="text-4xl md:text-5xl font-light leading-tight tracking-tight"
+              >
+                Code is not about complexity, but about clarity. Systems are
+                elegant when they solve problems with
+                <span class="font-bold italic">simplicity</span>.
+              </p>
+              <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-12 text-on-surface-variant font-light leading-relaxed"
+              >
+                <p>
+                  I build scalable web applications and data platforms that
+                  bridge technical precision with user-centric design. Each
+                  project is an opportunity to explore how clean architecture
+                  and thoughtful UI create better digital experiences.
+                </p>
+                <p>
+                  Every line of code begins with understanding the problem
+                  deeply. By prioritizing maintainability and performance, I
+                  ensure systems remain robust and adaptable to future needs.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- CTA Section -->
+      <section class="px-8 mb-24" id="contact">
+        <div
+          class="bg-primary text-on-primary py-32 px-12 flex flex-col items-center text-center"
+        >
+          <h2 class="text-xs tracking-[0.4em] uppercase mb-12">
+            Let's Build Something
+          </h2>
+          <a
+            class="text-4xl md:text-7xl font-black tracking-tighter hover:opacity-70 transition-opacity duration-300 mb-16"
+            href="mailto:hello@imanbudip.me"
+          >
+            HELLO@IMANBUDIP.ME
+          </a>
+          <div class="w-full max-w-2xl h-[1px] bg-on-primary/20 mb-16"></div>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-8 w-full max-w-4xl">
+            <div class="text-left">
+              <p class="text-[10px] tracking-widest uppercase opacity-50 mb-2">
+                Location
+              </p>
+              <p class="text-sm">Indonesia</p>
+            </div>
+            <div class="text-left">
+              <p class="text-[10px] tracking-widest uppercase opacity-50 mb-2">
+                Timezone
+              </p>
+              <p class="text-sm">GMT+7</p>
+            </div>
+            <div class="text-left">
+              <p class="text-[10px] tracking-widest uppercase opacity-50 mb-2">
+                Current
+              </p>
+              <p class="text-sm">Open for Work</p>
+            </div>
+            <div class="text-left">
+              <p class="text-[10px] tracking-widest uppercase opacity-50 mb-2">
+                Focus
+              </p>
+              <p class="text-sm">Full-Stack Dev</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-[#f9f9f9] w-full py-12 px-8 border-t border-[#c6c6c6]/20 flex flex-col md:flex-row justify-between items-center gap-8"
+    >
+      <div class="text-sm font-black text-black">IBPME</div>
+      <div
+        class="flex flex-wrap justify-center gap-8 font-['Inter'] text-[10px] tracking-[0.1em] uppercase"
+      >
+        <a
+          class="text-[#474747] hover:text-black underline underline-offset-4 transition-all duration-700"
+          href="https://github.com/ibpme"
+          target="_blank"
+          >GITHUB</a
+        >
+        <a
+          class="text-[#474747] hover:text-black underline underline-offset-4 transition-all duration-700"
+          href="https://linkedin.com/in/imanbudip"
+          target="_blank"
+          >LINKEDIN</a
+        >
+      </div>
+      <div
+        class="font-['Inter'] text-[10px] tracking-[0.1em] uppercase text-[#777777]"
+      >
+        © 2024 IMAN-BUDI PRANAKASIH. ALL RIGHTS RESERVED.
+      </div>
+    </footer>
   </body>
 </html>
